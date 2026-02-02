@@ -1,0 +1,398 @@
+.invoice-list-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: #fff;
+}
+
+.table-wrapper {
+  flex: 1;
+  overflow: auto; /* solo aquí */
+}
+
+
+.invoice-list-container {
+  padding: 24px;
+  background: #fff;
+}
+
+/* Breadcrumb */
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #7a7a7a;
+  margin-bottom: 16px;
+
+  .active {
+    color: #111;
+    font-weight: 500;
+  }
+
+  mat-icon {
+    font-size: 16px;
+  }
+}
+
+/* Empresa */
+
+.company-header h2 {
+  color: #111827 !important;
+  opacity: 1 !important;
+}
+
+.company-label {
+  color: #6b7280;
+  opacity: 1;
+}
+
+/* Toolbar */
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* Altura estándar toolbar */
+:host ::ng-deep {
+  ath-input-text,
+  ath-button,
+  .status-filter {
+    height: 40px;
+    display: flex;
+    align-items: center;
+  }
+}
+:host ::ng-deep .status-filter {
+
+  .mat-mdc-form-field-flex {
+    height: 40px;
+    align-items: center;
+  }
+
+  .mat-mdc-form-field-infix {
+    padding: 0 12px;
+    min-height: unset;
+  }
+
+  .mat-mdc-select-trigger {
+    height: 40px;
+    display: flex;
+    align-items: center;
+  }
+}
+:host ::ng-deep ath-input-text {
+  align-items: center;
+}
+
+:host ::ng-deep ath-input-text input {
+  height: 40px;
+  line-height: 40px;
+}
+
+.toolbar-left > * {
+  height: 40px;
+  display: flex;
+  align-items: center;
+}
+
+
+.search-label {
+  font-size: 13px;
+  color: #374151;
+}
+
+.status-filter {
+  width: 300px;
+
+  ::ng-deep .mat-mdc-form-field-flex {
+    height: 40px;
+  }
+
+  ::ng-deep .mat-mdc-select-trigger {
+    font-size: 13px;
+  }
+}
+
+
+.toolbar-right {
+  display: flex;
+  gap: 12px;
+}
+
+/* Tabla */
+
+.table-wrapper {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+}
+
+th {
+  font-size: 12px;
+  color: #6b7280;
+  background: #fafafa;
+}
+
+td {
+  font-size: 13px;
+}
+
+/* Estados */
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.primary {
+  background: #15803d;
+  color: white;
+}
+
+.accent {
+  background: #b45309;
+  color: white;
+}
+
+.warn {
+  background: #b91c1c;
+  color: white;
+}
+
+/* Paginador */
+
+mat-paginator {
+  margin-top: 8px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .toolbar-left {
+    flex-wrap: wrap;
+  }
+}
+
+/* Fuerza look claro como screenshot */
+
+.table-wrapper table {
+  background: white;
+}
+
+.mat-mdc-header-row {
+  background: #fafafa !important;
+}
+
+.mat-mdc-header-cell {
+  color: #6b7280 !important;
+  font-weight: 500;
+  font-size: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.mat-mdc-cell {
+  color: #111827 !important;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.mat-mdc-row:hover {
+  background: #f9fafb;
+}
+/* =====================================
+   FORZAR MATERIAL MDC (Angular 18)
+===================================== */
+
+:host ::ng-deep {
+
+  /* Texto general */
+
+  .mat-mdc-cell,
+  .mat-mdc-header-cell,
+  .mat-mdc-select-value,
+  .mat-mdc-option,
+  .mat-mdc-paginator,
+  .mat-mdc-paginator-range-label {
+    color: #111827 !important;
+  }
+
+  /* CHECKBOX */
+
+  .mat-mdc-checkbox .mdc-checkbox__background {
+    border: 2px solid #9ca3af !important;
+    background: white !important;
+  }
+
+  .mat-mdc-checkbox.mat-mdc-checkbox-checked
+  .mdc-checkbox__background {
+    background: #2563eb !important;
+    border-color: #2563eb !important;
+  }
+
+  .mat-mdc-checkbox .mdc-checkbox__checkmark-path {
+    stroke: white !important;
+  }
+
+  /* SELECT FILTRAR */
+
+  .mat-mdc-select-trigger {
+    color: #111827 !important;
+  }
+
+  .mat-mdc-form-field-outline {
+    color: #d1d5db !important;
+  }
+
+  .mat-mdc-form-field-flex {
+    background: white;
+  }
+
+  /* Opciones desplegable */
+
+  .mat-mdc-option {
+    color: #111827 !important;
+  }
+
+  /* PAGINATOR */
+
+  .mat-mdc-paginator {
+    background: white !important;
+  }
+
+  .mat-mdc-icon-button {
+    color: #374151 !important;
+  }
+
+  .mat-mdc-paginator-page-size-label,
+  .mat-mdc-paginator-range-label {
+    color: #6b7280 !important;
+  }
+
+}
+
+:host ::ng-deep {
+
+  /* Flechas paginator */
+
+  .mat-mdc-paginator .mat-mdc-icon-button svg {
+    fill: #374151 !important;
+  }
+
+  .mat-mdc-paginator .mat-mdc-icon-button {
+    opacity: 1 !important;
+  }
+
+}
+
+.selection-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  background: #eff6ff;
+  border-radius: 6px;
+  color: #1d4ed8;
+  font-size: 13px;
+
+  mat-icon {
+    font-size: 18px;
+  }
+
+  button {
+    margin-left: auto;
+    font-size: 12px;
+  }
+}
+
+:host ::ng-deep .clear-selection {
+  margin-left: auto;
+  color: #2563eb !important;
+  font-size: 12px;
+  font-weight: 500;
+}
+:host ::ng-deep {
+
+  /* Panel filtros */
+
+  .cdk-overlay-pane .mat-mdc-select-panel {
+    border-radius: 12px !important;
+    padding: 6px 0;
+  }
+
+  /* Opciones */
+
+  .mat-mdc-option {
+    font-size: 13px;
+    padding: 10px 16px !important;
+  }
+
+  .mat-mdc-option:hover {
+    background: #f3f4f6 !important;
+  }
+
+  /* Opción seleccionada */
+
+  .mat-mdc-option.mdc-list-item--selected {
+    background: #e5e7eb !important;
+    color: #111827 !important;
+  }
+
+  /* Flecha select */
+
+  .mat-mdc-select-arrow {
+    color: #374151 !important;
+  }
+
+}
+.table-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+  min-height: 56px;
+}
+
+/* Cuando no hay selección, el paginator se alinea a la derecha */
+.table-footer:not(:has(.selection-bar)) {
+  justify-content: flex-end;
+}
+
+/* Cuando hay selección, ambos comparten el espacio */
+.table-footer:has(.selection-bar) {
+  justify-content: space-between;
+}
+
+.selection-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: #eff6ff;
+  border-radius: 6px;
+  color: #1d4ed8;
+  font-size: 13px;
+  height: 40px;
+  box-sizing: border-box;
+}

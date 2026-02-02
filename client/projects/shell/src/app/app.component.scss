@@ -1,0 +1,22 @@
+/* app.component.scss o layout global */
+
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+mat-sidenav-container {
+  flex: 1;
+  height: 100%;
+}
+
+mat-sidenav-content {
+  height: 100%;
+  overflow: hidden; /* CLAVE */
+}
+
+.content-wrapper {
+  height: 100%;
+  overflow: hidden;
+}
